@@ -950,7 +950,7 @@ button {
   width: 100%;
   display: flex;
   align-items: center;
-  padding: 56px 0 68px;
+  padding: 56px 68px 68px;
 }
 
 .ap-hero-feature-copy {
@@ -1074,7 +1074,7 @@ button {
 
 .ap-hero-dots {
   position: absolute;
-  bottom: 14px;
+  bottom: 56px;
   left: 50%;
   transform: translateX(-50%);
   z-index: 12;
@@ -2243,7 +2243,7 @@ button {
 .ap-float-stack {
   position: fixed;
   right: 18px;
-  bottom: 22px;
+  bottom: 66px;
   z-index: 180;
   display: flex;
   flex-direction: column;
@@ -2464,7 +2464,7 @@ button {
 }
 
 .ap-drawer-foot {
-  padding: 16px 20px 20px;
+  padding: 16px 20px 64px;
   border-top: 1px solid var(--ap-border);
   background: var(--ap-surface);
 }
