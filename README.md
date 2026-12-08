@@ -1,6 +1,6 @@
-# W7 — Website Giới Thiệu & Catalog Nội Thất An Phát (Preview First)
+# W7 — Website Giới Thiệu & Catalog Nội Thất Đức Minh (Preview First)
 
-Trang web giới thiệu và trưng bày sản phẩm cho **Công ty TNHH Thương Mại & Sản Xuất Nội Thất An Phát**, xây dựng theo mô hình **HTML/CSS/JS tĩnh xem trước (`preview.html`)**, phân tách rõ bố cục thành phần chuẩn để dễ dàng chuyển đổi sang **WordPress + WooCommerce** sau này.
+Trang web giới thiệu và trưng bày sản phẩm cho **Công ty TNHH Thương Mại & Sản Xuất Nội Thất Đức Minh**, xây dựng theo mô hình **HTML/CSS/JS tĩnh xem trước (`preview.html`)**, phân tách rõ bố cục thành phần chuẩn để dễ dàng chuyển đổi sang **WordPress + WooCommerce** sau này.
 
 > **Lưu ý dữ liệu giả lập:** Thông tin Địa chỉ kho/văn phòng, Hotline, Zalo, Email và Mã số thuế hiển thị trong bản xem trước là dữ liệu minh họa giả lập.
 

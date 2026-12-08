@@ -1,5 +1,5 @@
 /* ==========================================================================
-   W7 — NỘI THẤT AN PHÁT (Interactive Engine)
+   W7 — NỘI THẤT ĐỨC MINH (Interactive Engine)
    Features:
    - Scroll reading progress hairline & sticky nav elevation
    - Multi-slide Hero Banner with Ken Burns, progress bar, swipe & pause-on-hover
@@ -8,7 +8,7 @@
    - Category Tab Filtering + "Xem tất cả" expand animation
    - Product Quick View Modal, News Article Reader Modal, Video Lightbox, Policy Modal
    - Interactive Slide-Over Shopping Cart Drawer (localStorage + demo checkout)
-   - Demo Order Tracking Modal (AP-202608 / AP-202612)
+   - Demo Order Tracking Modal (DM-202608 / DM-202612)
    - Scroll Reveal Observer & Animated Stat Counters & Left-Side Section Dots
    ========================================================================== */
 
@@ -509,7 +509,7 @@
         showToast('Giỏ hàng chưa có sản phẩm nào!');
         return;
       }
-      const orderCode = 'AP-' + Math.floor(202600 + Math.random() * 899);
+      const orderCode = 'DM-' + Math.floor(202600 + Math.random() * 899);
       openModal(`
         <div class="ap-modal-content-pad">
           <div style="font-size:12px;font-weight:800;color:#198ce6;text-transform:uppercase;margin-bottom:6px">Đặt hàng nhanh — Thanh toán khi nhận hàng (COD)</div>
@@ -518,7 +518,7 @@
           <form id="apDemoOrderForm">
             <div class="ap-form-field"><label>Họ và tên *</label><input type="text" required placeholder="Nguyễn Văn Minh"></div>
             <div class="ap-form-field"><label>Số điện thoại / Zalo *</label><input type="tel" required placeholder="098x xxx xxx"></div>
-            <div class="ap-form-field"><label>Địa chỉ giao &amp; lắp đặt *</label><textarea rows="2" required placeholder="Số nhà, đường, quận/huyện, tỉnh/thành phố..."></textarea></div>
+            <div class="ap-form-field"><label>Địa chỉ giao &amp; lắp đặt *</label><textarea rows="2" required placeholder="Số nhà, đường, phường/xã, tỉnh/thành phố..."></textarea></div>
             <button type="submit" class="ap-btn ap-btn-primary" style="width:100%;margin-top:6px">Gửi đơn đặt hàng ngay</button>
           </form>
         </div>
@@ -531,7 +531,7 @@
           saveCart();
           renderCart();
           closeAllOverlays();
-          showToast(`🎉 Đặt hàng thành công! Mã đơn: ${orderCode} — An Phát sẽ gọi xác nhận trong 15 phút.`);
+          showToast(`🎉 Đặt hàng thành công! Mã đơn: ${orderCode} — Đức Minh sẽ gọi xác nhận trong 15 phút.`);
         });
       }
     });
@@ -560,7 +560,7 @@
   function openQuickView(prod) {
     const specsList = (prod.specs.length
       ? prod.specs
-      : ['Sản xuất trực tiếp tại xưởng Nội Thất An Phát', 'Bảo hành chính hãng 24 tháng — 1 đổi 1 lỗi NSX', 'Giao nhanh & lắp đặt miễn phí tại Hà Nội & TP.HCM']
+      : ['Sản xuất trực tiếp tại xưởng Nội Thất Đức Minh', 'Bảo hành chính hãng 24 tháng — 1 đổi 1 lỗi NSX', 'Giao nhanh & lắp đặt miễn phí tại Hà Nội & TP.HCM']
     ).map((s) => `<li>${s}</li>`).join('');
 
     openModal(`
@@ -665,7 +665,7 @@
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
               </div>
               <div style="font-size:15px;font-weight:800">${videoCard.dataset.title}</div>
-              <div style="font-size:12.5px;opacity:0.85;margin-top:4px">Video trình chiếu thực tế tại Showroom Nội Thất An Phát (${videoCard.dataset.dur})</div>
+              <div style="font-size:12.5px;opacity:0.85;margin-top:4px">Video trình chiếu thực tế tại Showroom Nội Thất Đức Minh (${videoCard.dataset.dur})</div>
             </div>
           </div>
           <p style="font-size:13.5px;color:#475569;line-height:1.65">${videoCard.dataset.desc}</p>
@@ -698,9 +698,9 @@
         <div class="ap-modal-content-pad">
           <div style="font-size:12px;font-weight:800;color:#198ce6;text-transform:uppercase;margin-bottom:6px">Hệ thống tra cứu đơn hàng</div>
           <h3 style="font-size:21px;font-weight:800;color:#0052a3;margin-bottom:10px">Tra cứu trạng thái giao &amp; lắp đặt</h3>
-          <p style="font-size:13px;color:#64748b;margin-bottom:16px">Nhập mã đơn hàng (thử mã mẫu: <strong>AP-202608</strong> hoặc số điện thoại của bạn).</p>
+          <p style="font-size:13px;color:#64748b;margin-bottom:16px">Nhập mã đơn hàng (thử mã mẫu: <strong>DM-202608</strong> hoặc số điện thoại của bạn).</p>
           <form id="apTrackForm" style="display:flex;gap:10px;margin-bottom:16px">
-            <input type="text" id="apTrackCode" value="AP-202608" required style="flex:1;padding:10px 14px;border:1.5px solid #cdd8e6;border-radius:8px;font-size:14px">
+            <input type="text" id="apTrackCode" value="DM-202608" required style="flex:1;padding:10px 14px;border:1.5px solid #cdd8e6;border-radius:8px;font-size:14px">
             <button type="submit" class="ap-btn ap-btn-primary">Tra cứu</button>
           </form>
           <div id="apTrackResult"></div>
@@ -715,7 +715,7 @@
             <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:10px;padding:16px;font-size:13.5px;color:#0f172a">
               <div style="font-weight:800;color:#0052a3;margin-bottom:6px">Đơn hàng ${code} — Đang trên đường giao &amp; lắp đặt</div>
               <div style="color:#475569;line-height:1.65">
-                • <strong>08:30:</strong> Đã xuất kho Nội Thất An Phát (Kiểm định đủ phụ kiện).<br>
+                • <strong>08:30:</strong> Đã xuất kho Nội Thất Đức Minh (Kiểm định đủ phụ kiện).<br>
                 • <strong>10:15:</strong> Đội kỹ thuật đang vận chuyển tới địa chỉ khách hàng.<br>
                 • <strong>Dự kiến hoàn tất lắp đặt:</strong> Trong hôm nay • Hỗ trợ: <strong>0982 645 819</strong>.
               </div>
@@ -729,7 +729,7 @@
   const POLICIES = {
     'bao-hanh': {
       title: 'Chính sách bảo hành 24 tháng',
-      body: 'Toàn bộ sản phẩm ghế công thái học, bàn làm việc chân sắt sơn tĩnh điện, bàn ghế cafe và gaming của Nội Thất An Phát được bảo hành kết cấu khung và phụ kiện piston/bánh xe lên tới 24 tháng. Hỗ trợ bảo trì tận nơi nhanh trong 24–48 giờ tại Hà Nội và TP. HCM.'
+      body: 'Toàn bộ sản phẩm ghế công thái học, bàn làm việc chân sắt sơn tĩnh điện, bàn ghế cafe và gaming của Nội Thất Đức Minh được bảo hành kết cấu khung và phụ kiện piston/bánh xe lên tới 24 tháng. Hỗ trợ bảo trì tận nơi nhanh trong 24–48 giờ tại Hà Nội và TP. HCM.'
     },
     'bao-mat': {
       title: 'Chính sách bảo mật thông tin',
@@ -755,7 +755,7 @@
       if (!p) return;
       openModal(`
         <div class="ap-modal-content-pad">
-          <div style="font-size:12px;font-weight:800;color:#198ce6;text-transform:uppercase;margin-bottom:6px">Chính sách Nội Thất An Phát</div>
+          <div style="font-size:12px;font-weight:800;color:#198ce6;text-transform:uppercase;margin-bottom:6px">Chính sách Nội Thất Đức Minh</div>
           <h3 style="font-size:21px;font-weight:800;color:#0052a3;margin-bottom:12px">${p.title}</h3>
           <p style="font-size:14.5px;color:#334155;line-height:1.75">${p.body}</p>
         </div>
