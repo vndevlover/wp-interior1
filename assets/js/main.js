@@ -781,7 +781,7 @@
     btn.addEventListener('click', () => {
       $$('.ap-lang-btn').forEach((b) => b.classList.remove('is-active'));
       btn.classList.add('is-active');
-      showToast(btn.dataset.lang === 'en' ? 'English catalog mode ready (WPML/Polylang ready)' : 'Đã chuyển ngôn ngữ Tiếng Việt');
+      showToast(btn.dataset.lang === 'en' ? 'English catalog mode active' : 'Đã chuyển ngôn ngữ Tiếng Việt');
     });
   });
 
